@@ -78,21 +78,18 @@ h1{
 }
 .imagenes {
     display: grid;
-    grid-template-columns: repeat( minmax( 1fr));
-    gap: 10px;
-    justify-items: center;
-    padding: 20px;
+    grid-template-columns: 1fr;
+    gap: 5px;
 }
-.imagenes{
-    
-    gap: 20px;
-    padding: 15px; 
+.imagenes img{
+    width: 100%;
+    border-radius: 10px;  
 }
 body {
     background-color: #121212;
 }
 
-@media (max-width:567px){
+@media (max-width:575px){
     .nav{
         display: none;
         position: absolute;
